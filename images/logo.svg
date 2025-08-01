@@ -1,0 +1,52 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="20" cy="20" r="20" fill="#0d6efd"/>
+  
+  <!-- Graduation Cap -->
+  <g transform="translate(8, 12)">
+    <!-- Cap Base -->
+    <path d="M12 4L2 8L12 12L22 8L12 4Z" fill="#ffffff" stroke="#ffc107" stroke-width="0.5"/>
+    
+    <!-- Cap Top -->
+    <path d="M12 4L22 8V10C22 12 17 14 12 14C7 14 2 12 2 10V8L12 4Z" fill="#ffffff" opacity="0.9"/>
+    
+    <!-- Tassel -->
+    <circle cx="18" cy="6" r="1" fill="#ffc107"/>
+    <line x1="18" y1="7" x2="19" y2="10" stroke="#ffc107" stroke-width="0.8"/>
+    <circle cx="19" cy="10" r="0.5" fill="#ffc107"/>
+  </g>
+  
+  <!-- Book -->
+  <g transform="translate(6, 22)">
+    <rect x="0" y="0" width="8" height="6" rx="0.5" fill="#ffffff" stroke="#0d6efd" stroke-width="0.3"/>
+    <line x1="1" y1="1.5" x2="7" y2="1.5" stroke="#0d6efd" stroke-width="0.3"/>
+    <line x1="1" y1="3" x2="7" y2="3" stroke="#0d6efd" stroke-width="0.3"/>
+    <line x1="1" y1="4.5" x2="5" y2="4.5" stroke="#0d6efd" stroke-width="0.3"/>
+  </g>
+  
+  <!-- Globe -->
+  <g transform="translate(20, 22)">
+    <circle cx="6" cy="3" r="3" fill="none" stroke="#ffffff" stroke-width="0.8"/>
+    <path d="M3 3C3 1.5 4.5 0 6 0C7.5 0 9 1.5 9 3C9 4.5 7.5 6 6 6C4.5 6 3 4.5 3 3Z" fill="none" stroke="#ffffff" stroke-width="0.4"/>
+    <line x1="6" y1="0" x2="6" y2="6" stroke="#ffffff" stroke-width="0.4"/>
+    <line x1="3" y1="3" x2="9" y2="3" stroke="#ffffff" stroke-width="0.4"/>
+  </g>
+  
+  <!-- Mountain/Nepal Symbol -->
+  <g transform="translate(14, 26)">
+    <path d="M0 6L2 2L4 4L6 0L8 3L10 6H0Z" fill="#28a745" opacity="0.8"/>
+    <path d="M0 6L2 2L4 4L6 0L8 3L10 6" stroke="#ffffff" stroke-width="0.3" fill="none"/>
+  </g>
+  
+  <!-- Stars for Excellence -->
+  <g fill="#ffc107" opacity="0.7">
+    <path d="M6 6L6.5 7.5L8 7L7 8.5L8.5 8L7.5 9.5L6 9L6.5 7.5Z" transform="scale(0.3)"/>
+    <path d="M30 6L30.5 7.5L32 7L31 8.5L32.5 8L31.5 9.5L30 9L30.5 7.5Z" transform="scale(0.3)"/>
+    <path d="M30 30L30.5 31.5L32 31L31 32.5L32.5 32L31.5 33.5L30 33L30.5 31.5Z" transform="scale(0.3)"/>
+  </g>
+  
+  <!-- Company Initial 'K' -->
+  <g transform="translate(15, 8)">
+    <path d="M0 0V8M0 4L4 0M0 4L4 8" stroke="#ffc107" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
